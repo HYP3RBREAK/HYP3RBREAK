@@ -4,5 +4,4 @@
 
 
 [prns](https://youtu.be/dQw4w9WgXcQ?si=5L2Hu6wR82n9)ㅤㅤㅤㅤㅤㅤㅤㅤㅤ[straw](wip)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[ata](https://cyberluvk.atabook.org)
-ㅤㅤㅤ    ㅤ ㅤㅤ ㅤ[cyberluvkuvk](
-https://youtu.be/dQw4w9WgXcQ?si=5L2Hu6wR82n92_QQ)
+ㅤㅤㅤ    ㅤ ㅤㅤ 
